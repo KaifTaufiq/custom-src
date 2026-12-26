@@ -1,0 +1,22 @@
+{
+    "name": "Kaif Custom",
+    "description": "For My Custom Links",
+    "packages": [
+        {
+            "titleId": "PPSA38500",
+            "title": "GTA VI",
+            "version": "01.003.001",
+            "author": "Unknown Author",
+            "category": "PKG",
+            "description": "CUSTOM",
+            "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+            "filename": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00-A0103-V0103.pkg",
+            "downloadLinks": [
+                {
+                    "name": "CUSTOM",
+                    "url": "https://nexus-078.indi.tb-cdn.pw/dld/5b3796ad-848d-47d9-a2bc-2e051e2c93d1?token=9a95eda0-7765-4db8-80d9-1e7df0a51b3f"
+                }
+            ]
+        }
+    ]
+}
